@@ -1,0 +1,26 @@
+question,expected,student,score,correct
+1,D,D,4.0,Yes
+2,B,B,4.0,Yes
+3,D,D,4.0,Yes
+4,A C,B,0.0,No
+5,E,A,0.0,No
+6,B,C,0.0,No
+7,C,D,0.0,No
+8,B,A,0.0,No
+9,C,A,0.0,No
+10,B,C,0.0,No
+11,C,D,0.0,No
+12,B,E,0.0,No
+13,D,A,0.0,No
+14,A D,C,0.0,No
+15,B,D,0.0,No
+16,A,A,4.0,Yes
+17,C,A,0.0,No
+18,C,C,4.0,Yes
+19,C,D,0.0,No
+20,B,A,0.0,No
+21,B,A,0.0,No
+22,A B C,C,1.33,No
+23,A,D,0.0,No
+24,C,A,0.0,No
+25,D,C,0.0,No
